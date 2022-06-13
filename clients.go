@@ -24,7 +24,6 @@ func newClient(conn *websocket.Conn) *Client {
 func broadcast(msgChan chan string) {
 	for msg := range msgChan {
 		for client, _ := range Clients {
-
 			err := client.conn.WriteMessage(websocket.TextMessage, []byte(msg))
 			if err != nil {
 				log.Println(err)
