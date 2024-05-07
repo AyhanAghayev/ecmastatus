@@ -3,9 +3,7 @@ ecmastatus
 
 === Personal Usage Warning ===
 
-This is a simple webserver to announce not so important updates on my blog
-
-Also the code is fucking unreadable
+This is a simple webserver to announce not so important updates on my blog in real-time
 
 ---
 
